@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="StockPilot.Business/StockPilot.Business.csproj" />
+  <Project Path="StockPilot.DataAccess/StockPilot.DataAccess.csproj" />
+  <Project Path="StockPilot.Entities/StockPilot.Entities.csproj" />
+  <Project Path="StockPilot.UI/StockPilot.UI.csproj" />
+</Solution>
