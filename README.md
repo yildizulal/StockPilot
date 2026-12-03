@@ -1,566 +1,344 @@
-\# 🚀 StockPilot
+<h1 align="center">🚀 StockPilot</h1>
 
+<h3 align="center">Inventory & Sales Management System</h3>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge" alt="C#">
+  <img src="https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge" alt=".NET">
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" alt="SQL Server">
+  <img src="https://img.shields.io/badge/Windows_Forms-0078D4?style=for-the-badge" alt="Windows Forms">
+  <img src="https://img.shields.io/badge/Version-1.0.0-16A34A?style=for-the-badge" alt="Version">
+</p>
 
-\### Inventory \& Sales Management System
+<p align="center">
+  A modern desktop application for inventory tracking, sales management,
+  customer operations, and business analytics.
+</p>
 
+---
 
+## 📌 Project Overview
 
-!\[C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
+StockPilot is a Windows desktop application designed to simplify inventory
+and sales management through a centralized and user-friendly interface.
 
-!\[.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge)
+Developed using C#, .NET 10, Windows Forms, and SQL Server, the application
+implements a four-layer architecture focused on maintainability,
+separation of concerns, and reusable business logic.
 
-!\[SQL Server](https://img.shields.io/badge/SQL\_Server-CC2927?style=for-the-badge)
+## 🖥️ Application Preview
 
-!\[Windows Forms](https://img.shields.io/badge/Windows\_Forms-0078D4?style=for-the-badge)
+### Dashboard
 
-!\[Version](https://img.shields.io/badge/Version-1.0.0-success?style=for-the-badge)
+Monitor inventory performance, sales revenue, stock values,
+category distribution, and critical stock levels.
 
+<p align="center">
+  <img src="./screenshots/dashboard.png" alt="StockPilot Dashboard" width="100%">
+</p>
 
-
-\## 📌 Project Overview
-
-
-
-StockPilot is a modern Windows desktop application designed
-
-to simplify inventory tracking, product management, customer
-
-management, sales operations, and business reporting.
-
-
-
-Built with C#, .NET 10, Windows Forms, and SQL Server,
-
-the application follows a four-layer architecture to promote
-
-maintainability, separation of concerns, and code reusability.
-
-
-
-\## 📸 Application Preview
-
-
-
-\### Dashboard
-
-
-
-Real-time inventory metrics, sales statistics, category
-
-distribution, and critical stock indicators.
-
-
-
-!\[Dashboard](screenshots/dashboard.png)
-
-
-
-\### Product Management
-
-
+### Product Management
 
 Create, update, search, activate, and deactivate products.
+Manage purchase prices, selling prices, and inventory quantities.
 
-Monitor stock quantities, purchase prices, and selling prices.
+<p align="center">
+  <img src="./screenshots/products.png" alt="Product Management" width="100%">
+</p>
 
+### Category Management
 
+Organize products into categories with search,
+validation, and active/inactive status management.
 
-!\[Products](screenshots/products.png)
+<p align="center">
+  <img src="./screenshots/categories.png" alt="Category Management" width="100%">
+</p>
 
+### Stock Movement Management
 
+Track incoming and outgoing stock, monitor transaction history,
+and prevent insufficient stock operations.
 
-\### Category Management
+<p align="center">
+  <img src="./screenshots/stock-movements.png" alt="Stock Movements" width="100%">
+</p>
 
+### Customer Management
 
+Create and update customer records, search customer information,
+and manage account status.
 
-Organize products into categories and manage category status.
+<p align="center">
+  <img src="./screenshots/customers.png" alt="Customer Management" width="100%">
+</p>
 
+### Sales Management
 
+Manage shopping carts, complete sales transactions,
+generate receipts, and cancel sales with automatic stock restoration.
 
-!\[Categories](screenshots/categories.png)
+<p align="center">
+  <img src="./screenshots/sales.png" alt="Sales Management" width="100%">
+</p>
 
+### Reports & Analytics
 
+Generate business reports, analyze inventory data,
+and export results to Excel and CSV files.
 
-\### Stock Movements
+<p align="center">
+  <img src="./screenshots/reports.png" alt="Reports and Analytics" width="100%">
+</p>
 
+---
 
+## ✨ Key Features
 
-Track incoming and outgoing inventory with detailed
+| Module | Features |
+| :--- | :--- |
+| Dashboard | Inventory metrics, revenue statistics, category distribution |
+| Products | Product creation, updates, search, status management |
+| Categories | Category organization and management |
+| Stock Movements | Stock entry, stock exit, transaction history |
+| Customers | Customer records, search, account status |
+| Sales | Shopping cart, sales transactions, receipt generation |
+| Sales Cancellation | Automatic stock restoration |
+| Reports | Inventory and business analytics |
+| Data Export | Excel and CSV export |
+| Validation | Required field and insufficient stock validation |
 
-transaction history and insufficient stock validation.
+---
 
-
-
-!\[Stock Movements](screenshots/stock-movements.png)
-
-
-
-\### Customer Management
-
-
-
-Manage customer information, search records, and control
-
-customer account status.
-
-
-
-!\[Customers](screenshots/customers.png)
-
-
-
-\### Sales Management
-
-
-
-Create sales transactions, manage shopping carts,
-
-generate receipts, and cancel sales with automatic
-
-stock restoration.
-
-
-
-!\[Sales](screenshots/sales.png)
-
-
-
-\### Reports \& Analytics
-
-
-
-Generate inventory and business reports and export
-
-results to Excel and CSV formats.
-
-
-
-!\[Reports](screenshots/reports.png)
-
-
-
-\## ✨ Key Features
-
-
-
-\- Modern Windows Forms user interface
-
-\- Inventory dashboard and business metrics
-
-\- Product and category management
-
-\- Customer management
-
-\- Stock entry and exit operations
-
-\- Automatic opening stock records
-
-\- Critical stock monitoring
-
-\- Insufficient stock validation
-
-\- Shopping cart and sales transactions
-
-\- Sales receipt generation
-
-\- Sales cancellation and automatic stock restoration
-
-\- Business reporting
-
-\- Excel and CSV export
-
-\- Search and filtering capabilities
-
-\- Active and inactive record management
-
-
-
-\## 🛠️ Technology Stack
-
-
+## 🛠️ Technology Stack
 
 | Technology | Purpose |
-
-|------------|---------|
-
-| C# | Application development |
-
+| :--- | :--- |
+| C# | Primary programming language |
 | .NET 10 | Application framework |
-
 | Windows Forms | Desktop user interface |
-
 | SQL Server | Relational database |
-
-| ADO.NET | Database operations |
-
+| ADO.NET | Database access |
 | Microsoft.Data.SqlClient | SQL Server connectivity |
-
-| Git | Version control |
-
 | Visual Studio | Development environment |
+| Git & GitHub | Version control |
 
+---
 
+## 🏗️ Software Architecture
 
-\## 🏗️ Software Architecture
-
-
-
-StockPilot follows a four-layer architecture.
-
-
+StockPilot follows a four-layer architecture to separate
+presentation, business logic, data access, and domain models.
 
 ```mermaid
-
 flowchart TD
+    UI["Presentation Layer - StockPilot.UI"]
+    BL["Business Layer - StockPilot.Business"]
+    DAL["Data Access Layer - StockPilot.DataAccess"]
+    DB[("SQL Server - StockPilotDB")]
+    ENT["Entities Layer - Shared Models"]
 
-&#x20;   UI\["Presentation Layer - StockPilot.UI"]
+    UI --> BL
+    BL --> DAL
+    DAL --> DB
 
-&#x20;   BL\["Business Layer - StockPilot.Business"]
-
-&#x20;   DAL\["Data Access Layer - StockPilot.DataAccess"]
-
-&#x20;   DB\[("SQL Server - StockPilotDB")]
-
-&#x20;   ENT\["Shared Models - StockPilot.Entities"]
-
-
-
-&#x20;   UI --> BL
-
-&#x20;   BL --> DAL
-
-&#x20;   DAL --> DB
-
-
-
-&#x20;   UI -.-> ENT
-
-&#x20;   BL -.-> ENT
-
-&#x20;   DAL -.-> ENT
-
+    UI -.-> ENT
+    BL -.-> ENT
+    DAL -.-> ENT
 ```
 
+### Presentation Layer
 
+Responsible for Windows Forms, user interactions,
+custom controls, and visual presentation.
 
-\### Presentation Layer
+### Business Layer
 
+Handles application services, business rules,
+validation, and operational workflows.
 
+### Data Access Layer
 
-Responsible for the user interface, user interactions,
+Manages SQL queries, database connections,
+repositories, and transactions.
 
-forms, and visual presentation.
+### Entities Layer
 
+Contains shared domain entities and data models.
 
+---
 
-\### Business Layer
-
-
-
-Handles business rules, validation, and application services.
-
-
-
-\### Data Access Layer
-
-
-
-Manages database connections, repositories,
-
-SQL queries, and database transactions.
-
-
-
-\### Entities Layer
-
-
-
-Contains shared data models and domain entities.
-
-
-
-\## 📂 Project Structure
-
-
+## 📂 Project Structure
 
 ```text
-
 StockPilot/
-
+│
 ├── StockPilot.Business/
-
 │   └── Services/
-
+│
 ├── StockPilot.DataAccess/
-
 │   ├── Database/
-
 │   └── Repositories/
-
+│
 ├── StockPilot.Entities/
-
 │   └── Models/
-
+│
 ├── StockPilot.UI/
-
 │   ├── Controls/
-
 │   └── Theme/
-
+│
 ├── database/
-
 │   └── StockPilotDB.sql
-
+│
 ├── screenshots/
-
+│
 ├── .gitignore
-
 ├── README.md
-
 └── StockPilotModern.slnx
-
 ```
 
+---
 
+## 🗄️ Database Design
 
-\## 🗄️ Database Design
+StockPilot uses a relational SQL Server database
+to manage inventory, customer, and sales operations.
 
+The main database entities are:
 
+- Products
+- Categories
+- Customers
+- Stock Movements
+- Sales
+- Sale Items
 
-The application uses a relational SQL Server database
+The database setup script is available at:
 
-to manage inventory and sales operations.
+[StockPilotDB.sql](./database/StockPilotDB.sql)
 
+---
 
+## 🔒 Business Rules & Data Integrity
 
-Main database entities:
+- Opening stock quantities are recorded in stock movement history.
+- Insufficient stock operations are rejected.
+- Completed sales reduce available inventory.
+- Cancelled sales restore the corresponding stock quantities.
+- Duplicate sales cancellation is prevented.
+- Critical stock levels are monitored.
+- Required fields are validated.
+- SQL transactions are used for relevant database operations.
 
+---
 
+## ⚙️ Getting Started
 
-\- Products
+### Prerequisites
 
-\- Categories
+- Windows operating system
+- Visual Studio with .NET desktop development workload
+- .NET 10 SDK
+- SQL Server or SQL Server Express
+- SQL Server Management Studio (SSMS)
 
-\- Customers
-
-\- Stock Movements
-
-\- Sales
-
-\- Sale Items
-
-
-
-The database setup script is available in:
-
-
-
-`database/StockPilotDB.sql`
-
-
-
-\## 🔒 Business Rules \& Data Integrity
-
-
-
-\- Stock quantities cannot become negative.
-
-\- Opening stock is recorded in stock movement history.
-
-\- Sales transactions reduce available inventory.
-
-\- Cancelled sales restore the corresponding stock.
-
-\- Duplicate sales cancellation is prevented.
-
-\- Critical stock levels are monitored.
-
-\- Required fields are validated.
-
-\- SQL transactions are used for relevant operations.
-
-
-
-\## ⚙️ Getting Started
-
-
-
-\### Prerequisites
-
-
-
-\- Windows operating system
-
-\- Visual Studio with .NET desktop development workload
-
-\- .NET 10 SDK
-
-\- SQL Server or SQL Server Express
-
-\- SQL Server Management Studio (SSMS)
-
-
-
-\### 1. Clone the Repository
-
-
+### 1. Clone the Repository
 
 ```bash
-
 git clone https://github.com/yildizulal/StockPilot.git
-
 cd StockPilot
-
 ```
 
+### 2. Configure the Database
 
+Open SQL Server Management Studio and execute the database
+setup script in a new database environment.
 
-\### 2. Configure the Database
+```text
+database/StockPilotDB.sql
+```
 
+### 3. Configure the Connection String
 
+Open the following file:
 
-Open SQL Server Management Studio and execute:
+```text
+StockPilot.DataAccess/Database/DbConnectionFactory.cs
+```
 
+Update the connection string according to your SQL Server
+configuration.
 
+The default configuration uses a local SQL Server Express
+instance with Windows Authentication.
 
-`database/StockPilotDB.sql`
+### 4. Run the Application
 
+1. Open `StockPilotModern.slnx` in Visual Studio.
+2. Restore NuGet packages.
+3. Set `StockPilot.UI` as the startup project.
+4. Build the solution.
+5. Press F5 to run the application.
 
+---
 
-Use a new database environment for initial setup.
-
-
-
-\### 3. Configure the Connection String
-
-
-
-Open:
-
-
-
-`StockPilot.DataAccess/Database/DbConnectionFactory.cs`
-
-
-
-Update the SQL Server connection string according to
-
-your local environment.
-
-
-
-The default configuration uses Windows Authentication
-
-and a local SQL Server Express instance.
-
-
-
-\### 4. Open the Solution
-
-
-
-Open `StockPilotModern.slnx` in Visual Studio.
-
-
-
-\- Restore NuGet packages.
-
-\- Set StockPilot.UI as the startup project.
-
-\- Build the solution.
-
-\- Press F5 to run the application.
-
-
-
-\## 🧪 Testing
-
-
+## 🧪 Testing
 
 Manual functional testing has been performed for:
 
-
-
-\- Application startup and database connectivity
-
-\- Product creation
-
-\- Category management
-
-\- Customer management
-
-\- Opening stock records
-
-\- Insufficient stock validation
-
-\- Sales transactions
-
-\- Sales cancellation
-
-\- Stock restoration
-
-\- Report generation
-
-\- Excel and CSV exports
-
-
+- Application startup
+- SQL Server connectivity
+- Product creation
+- Category management
+- Customer management
+- Automatic opening stock records
+- Insufficient stock validation
+- Sales transactions
+- Sales receipt generation
+- Sales cancellation
+- Automatic stock restoration
+- Report generation
+- Excel and CSV exports
 
 Fresh database installation and additional edge-case
-
 testing remain to be verified.
 
+---
 
+## 🎯 Project Objectives
 
-\## 🎯 Project Objectives
+This project demonstrates practical experience in:
 
+- C# and .NET application development
+- Object-oriented programming
+- Layered software architecture
+- Repository-based data access
+- Relational database design
+- SQL transaction management
+- Business logic implementation
+- Desktop user interface development
+- Inventory and sales workflows
+- Git version control
 
+---
 
-This project was developed to demonstrate practical
+## 👩‍💻 Developer
 
-experience in:
-
-
-
-\- Object-oriented programming
-
-\- Layered software architecture
-
-\- Relational database design
-
-\- Repository-based data access
-
-\- Business logic implementation
-
-\- Desktop application development
-
-\- Inventory and sales management workflows
-
-\- Version control with Git
-
-
-
-\## 👩‍💻 Developer
-
-
-
-\*\*Zülal Yıldız\*\*
-
-
+<h3>Zülal Yıldız</h3>
 
 Software Developer
 
+<p>
+  <a href="https://github.com/yildizulal">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://zulalyildizagency.com">
+    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
+  </a>
+</p>
 
+---
 
-\- GitHub: https://github.com/yildizulal
-
-\- Portfolio: https://zulalyildizagency.com
-
-
-
-\---
-
-
-
-\*\*StockPilot — Inventory made simple.\*\*
-
+<p align="center">
+  <strong>StockPilot — Inventory made simple.</strong>
+</p>
